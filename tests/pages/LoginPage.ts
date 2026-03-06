@@ -24,3 +24,36 @@ export class LoginPage {
     await this.loginButton.click();
   }
 }
+
+
+
+
+
+
+
+
+/*
+La clase LoginPage.ts es una de las piezas más importantes del actual framework de automatización.
+Representa lo que en testing se conoce como Page Object Model (POM).
+
+/**
+ * LoginPage
+ *
+ * Representa la página de Login de la aplicación bancaria.
+ *
+ * Implementa el patrón Page Object Model (POM) para encapsular:
+ * - locators de la página
+ * - acciones de login
+ *
+ * Beneficios:
+ * - evita duplicación de código
+ * - centraliza locators
+ * - facilita mantenimiento del framework
+ *
+ * Uso:
+ * const loginPage = new LoginPage(page);
+ * await loginPage.goto();
+ * await loginPage.login('ACC001','1234');
+ */
+
+*/
