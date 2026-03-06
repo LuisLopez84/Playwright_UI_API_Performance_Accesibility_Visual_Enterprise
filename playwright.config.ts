@@ -127,7 +127,7 @@ use: {
         ...devices['Desktop Chrome'],
         baseURL: env.uiBaseUrl
     }
-  }
+  },
 
   // =========================
   // SECURITY
