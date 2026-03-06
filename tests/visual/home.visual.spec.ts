@@ -9,3 +9,15 @@ test('homepage visual test', async ({ page }) => {
   });
 
 });
+
+
+
+
+
+
+/*
+
+
+
+
+*/

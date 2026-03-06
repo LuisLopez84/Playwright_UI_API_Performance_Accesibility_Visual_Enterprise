@@ -128,5 +128,16 @@ use: {
         baseURL: env.uiBaseUrl
     }
   }
+
+  // =========================
+  // SECURITY
+  // =========================
+  {
+    name: 'security',
+    testMatch: 'tests/security/**/*.spec.ts',
+    use: {
+      baseURL: env.uiBaseUrl
+    }
+  }
 ]
 });
