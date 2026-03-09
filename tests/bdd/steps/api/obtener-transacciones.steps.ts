@@ -7,7 +7,7 @@ Then(
     const body = apiContext.body;
 
     // =============================
-    // 1️⃣ CONTRACT VALIDATION
+    // 1️ CONTRACT VALIDATION
     // =============================
 
     expect(body).toHaveProperty('success');
@@ -18,7 +18,7 @@ Then(
     expect(body.transactions.length).toBeGreaterThan(0);
 
     // =============================
-    // 2️⃣ STRUCTURE VALIDATION
+    // 2️ STRUCTURE VALIDATION
     // =============================
 
     const transaction = body.transactions[0];
@@ -31,7 +31,7 @@ Then(
     expect(transaction).toHaveProperty('account');
 
     // =============================
-    // 3️⃣ TYPE VALIDATION
+    // 3️ TYPE VALIDATION
     // =============================
 
     expect(typeof transaction.id).toBe('string');
@@ -42,7 +42,7 @@ Then(
     expect(typeof transaction.account).toBe('string');
 
     // =============================
-    // 4️⃣ BUSINESS RULE VALIDATION
+    // 4️ BUSINESS RULE VALIDATION
     // =============================
 
     expect(['credit', 'debit']).toContain(transaction.type);

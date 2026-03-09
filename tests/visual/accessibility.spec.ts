@@ -22,7 +22,15 @@ test('homepage accessibility scan', async ({ page }) => {
 
 
 
+
+
+
+
+
+
 /*
+Documentación:
+
 Esta clase es la que habilita las pruebas de accesibilidad automáticas dentro de tu framework Playwright.
 Es un tipo de pruebas no funcionales muy usadas hoy en proyectos enterprise porque muchas organizaciones deben cumplir estándares
 como WCAG, ADA, EN-301-549, etc

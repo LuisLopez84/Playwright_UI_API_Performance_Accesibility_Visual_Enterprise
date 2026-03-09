@@ -8,7 +8,30 @@ loginPage: async ({ page }, use) => {
 });
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /**
+Documentación:
+
 *Esta clase crea una fixture personalizada llamada loginPage.
 *En otras palabras:
 *Le dice a Playwright:

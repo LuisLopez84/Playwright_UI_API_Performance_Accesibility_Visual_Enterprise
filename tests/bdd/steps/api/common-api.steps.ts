@@ -29,7 +29,7 @@ When(
     apiContext.duration = duration;
     apiContext.body = body;
 
-    // ✅ Attach correcto
+    // Attach correcto
     await attachJson(`Response - ${endpoint}`, body);
 
     await attachJson(`Metadata - ${endpoint}`, {
@@ -40,7 +40,7 @@ When(
   }
 );
 
-// ✅ Ahora los Then están fuera del When
+// Ahora los Then están fuera del When
 
 Then(
   'el código de respuesta debe ser {int}',

@@ -12,7 +12,26 @@ After(async () => {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
+Documentación:
+
 Esta clase ejecuta código automáticamente antes y después de cada escenario.
 Los hooks permiten ejecutar código en momentos específicos del ciclo de ejecución.
 
@@ -22,8 +41,6 @@ Before(async () => {
 });
 
 Esto se ejecuta antes de cada escenario BDD.
-
-
 
 Hook After:
 After(async () => {

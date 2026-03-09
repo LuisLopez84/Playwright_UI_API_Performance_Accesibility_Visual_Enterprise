@@ -15,6 +15,20 @@ test('homepage visual test', async ({ page }) => {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*
 Documentación:
 Qué es Visual Testing

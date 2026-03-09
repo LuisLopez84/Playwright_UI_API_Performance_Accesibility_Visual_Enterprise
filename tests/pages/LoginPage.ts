@@ -33,6 +33,8 @@ export class LoginPage {
 
 
 /*
+Documentación:
+
 La clase LoginPage.ts es una de las piezas más importantes del actual framework de automatización.
 Representa lo que en testing se conoce como Page Object Model (POM).
 

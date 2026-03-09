@@ -22,7 +22,16 @@ export { expect };
 
 
 
+
+
+
+
+
+
+
 /*
+Documentación:
+
 Esta clase es el corazón que conecta Cucumber-style BDD con Playwright.
 
 Qué hace esta clase en el framework

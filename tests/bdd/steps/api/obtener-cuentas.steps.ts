@@ -7,7 +7,7 @@ Then(
     const body = apiContext.body;
 
     // =============================
-    // 1️⃣ CONTRACT VALIDATION
+    // 1️ CONTRACT VALIDATION
     // =============================
 
     expect(body).toHaveProperty('success');
@@ -18,7 +18,7 @@ Then(
     expect(body.accounts.length).toBeGreaterThan(0);
 
     // =============================
-    // 2️⃣ VALIDACIÓN COMPLETA DE LISTA
+    // 2️ VALIDACIÓN COMPLETA DE LISTA
     // =============================
 
     body.accounts.forEach((account: any) => {
@@ -40,7 +40,7 @@ Then(
       expect(typeof account.currency).toBe('string');
 
       // =============================
-      // 3️⃣ REGLAS DE NEGOCIO
+      // 3️ REGLAS DE NEGOCIO
       // =============================
 
       // ID debe comenzar con ACC
@@ -56,7 +56,7 @@ Then(
       expect(account.displayNumber).toMatch(/\*\*\*\*/);
 
       // =============================
-      // 4️⃣ VALIDACIONES POR TIPO
+      // 4️ VALIDACIONES POR TIPO
       // =============================
 
       if (account.type === 'Tarjeta de Crédito') {

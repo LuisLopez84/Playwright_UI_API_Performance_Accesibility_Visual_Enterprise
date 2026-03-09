@@ -10,7 +10,7 @@ Then(
     const body = apiContext.body;
 
     // =============================
-    // 1️⃣ VALIDACIÓN CONTRACT
+    // 1️ VALIDACIÓN CONTRACT
     // =============================
 
     expect(body).toHaveProperty('success');
@@ -27,7 +27,7 @@ Then(
     expect(Array.isArray(data.cards)).toBe(true);
 
     // =============================
-    // 2️⃣ VALIDACIÓN PERSONAL INFO
+    // 2️ VALIDACIÓN PERSONAL INFO
     // =============================
 
     const personal = data.personalInfo;
@@ -43,7 +43,7 @@ Then(
     expect(personal.dni).toMatch(/\d/);
 
     // =============================
-    // 3️⃣ VALIDACIÓN DE CUENTAS
+    // 3️ VALIDACIÓN DE CUENTAS
     // =============================
 
     data.accounts.forEach((account: any) => {
@@ -67,7 +67,7 @@ Then(
     });
 
     // =============================
-    // 4️⃣ VALIDACIÓN DE TARJETAS
+    // 4️ VALIDACIÓN DE TARJETAS
     // =============================
 
     data.cards.forEach((card: any) => {

@@ -53,6 +53,8 @@ test('Performance Budget', async ({ page }) => {
 
 
 /*
+Documentación:
+
 Esta clase core-web-vitals.spec.ts es la que permite que tu framework también ejecute pruebas de rendimiento (performance testing) directamente con Playwright.
 
 Qué objetivo tiene esta clase:

@@ -16,7 +16,22 @@ export class HeaderComponent {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 /**
+Documentación:
+
 *Esta clase representa el encabezado (header) de la aplicación.
 *En automatización se llama:
 *Component Object Model
